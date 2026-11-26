@@ -176,7 +176,7 @@ This project demonstrates the practical implementation of Bootstrap framework co
 👨‍💻 Author
 
 Your Name
-B.Tech CSE Student
+Keerthana Palanki
 
 ---
 
